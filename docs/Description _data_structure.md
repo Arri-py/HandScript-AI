@@ -7,7 +7,7 @@
 ✓ Не вызывает желания выкинуть ноут в окно  
 
 ## 📌 Где живет датасет?  
-**[Гугл Диск](https://drive.google.com/drive/folders/17Wfp3kLH8beWT5GRcoV5iwuVch_BtTu1?usp=sharing)**
+**[Гугл Диск](https://drive.google.com/..........)**
 
 ## � Структура-магистратура 
 
